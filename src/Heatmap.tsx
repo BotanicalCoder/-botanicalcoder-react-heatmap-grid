@@ -1,5 +1,12 @@
 import { getColsClass } from "./utils/getColsClass";
 import { getTone } from "./utils/getTone";
+import type {
+  HeatmapProps,
+  // HeatmapThresholds,
+  // TitleArgs,
+  // RenderArgs,
+  // Tone,
+} from "./types";
 
 export function Heatmap<T = unknown>({
   // axes
@@ -81,18 +88,18 @@ export function Heatmap<T = unknown>({
       className={`heatmap-container ${classNames.container || ""}`}
       style={{
         // palette
-        ["--color-empty" as any]: colorRange.empty,
-        ["--color-low" as any]: colorRange.low,
-        ["--color-medium" as any]: colorRange.medium,
-        ["--color-high" as any]: colorRange.high,
+        ["--color-empty" as string]: colorRange.empty,
+        ["--color-low" as string]: colorRange.low,
+        ["--color-medium" as string]: colorRange.medium,
+        ["--color-high" as string]: colorRange.high,
         // layout
-        ["--axis-width" as any]: `${firstColumnWidthPx}px`,
-        ["--cell-min" as any]: `${cellMinWidthPx}px`,
-        ["--cell-size" as any]: `${cellSizePx}px`,
-        ["--cell-gap" as any]: `${cellGapPx}px`,
-        ["--cell-radius" as any]: `${cellBorderRadiusPx}px`,
-        ["--cell-border" as any]: cellBorderColor,
-        ["--cols" as any]: xLabels.length,
+        ["--axis-width" as string]: `${firstColumnWidthPx}px`,
+        ["--cell-min" as string]: `${cellMinWidthPx}px`,
+        ["--cell-size" as string]: `${cellSizePx}px`,
+        ["--cell-gap" as string]: `${cellGapPx}px`,
+        ["--cell-radius" as string]: `${cellBorderRadiusPx}px`,
+        ["--cell-border" as string]: cellBorderColor,
+        ["--cols" as string]: xLabels.length,
       }}
     >
       {showCaption && (
