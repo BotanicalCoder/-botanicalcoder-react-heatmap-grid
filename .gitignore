@@ -1,0 +1,65 @@
+# Node
+node_modules/
+.pnpm-store/
+.pnp.*
+.eslintcache
+.nyc_output
+coverage/
+coverage-final.json
+
+# Build artifacts
+dist/
+dist-ssr/
+*.tsbuildinfo
+.tsup/
+.turbo/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+bun-debug.log*
+
+# Env files (keep a clean example)
+.env
+.env.*
+!.env.example
+
+# Vite / bundler caches
+.vite/
+*.vite.svg
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Tooling
+.cache/
+.parcel-cache/
+.stylelintcache
+
+# Deploy targets
+.vercel/
+.netlify/
+
+# Demo app outputs
+demo/node_modules/
+demo/dist/
+demo/.vite/
+demo/.vercel/
+demo/.netlify/
+demo/coverage/
+
+# Optional: choose ONE lockfile to keep; comment/uncomment as you prefer
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+# bun.lockb

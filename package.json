@@ -1,0 +1,59 @@
+{
+  "name": "@botanicalcoder/react-heatmap-grid",
+  "version": "0.1.0",
+  "description": "Accessible, data-agnostic React heatmap with CSS variables and typed API.",
+  "keywords": [
+    "react",
+    "heatmap",
+    "charts",
+    "typescript",
+    "css-variables"
+  ],
+  "author": "Botanicalcoder <chibuezeevansokocha@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/botanicalcoder/react-heatmap-grid.git"
+  },
+  "homepage": "https://github.com/botanicalcoder/react-heatmap-grid#readme",
+  "bugs": {
+    "url": "https://github.com/botanicalcoder/react-heatmap-grid/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs",
+      "default": "./dist/index.js"
+    },
+    "./styles.css": "./dist/styles.css"
+  },
+  "sideEffects": [
+    "./dist/styles.css"
+  ],
+  "files": [
+    "dist"
+  ],
+  "peerDependencies": {
+    "react": ">=17 || ^18 || ^19",
+    "react-dom": ">=17 || ^18 || ^19"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "tsup": "^8.0.1",
+    "typescript": "^5.5.0"
+  },
+  "scripts": {
+    "build": "tsup",
+    "clean": "rimraf dist",
+    "prepublishOnly": "npm run build",
+    "release:patch": "npm version patch && npm publish --access public",
+    "release:minor": "npm version minor && npm publish --access public",
+    "release:major": "npm version major && npm publish --access public"
+  }
+}
