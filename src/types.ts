@@ -1,17 +1,17 @@
-type HeatmapColorRange = {
+export type HeatmapColorRange = {
   empty: string;
   low: string;
   medium: string;
   high: string;
 };
 
-type HeatmapThresholds = {
+export type HeatmapThresholds = {
   low: number;
   medium: number;
   high: number;
 };
 
-type HeatmapClassNames = {
+export type HeatmapClassNames = {
   container?: string;
   caption?: string;
   rowGrid?: string;
@@ -20,12 +20,12 @@ type HeatmapClassNames = {
   cell?: string;
 };
 
-type HeatmapRow<T> = {
+export type HeatmapRow<T> = {
   y: string; // e.g. "Mon" (must match an entry in yLabels to render on that row)
   data: T[]; // items for that row
 };
 
-type HeatmapProps<T> = {
+export type HeatmapProps<T> = {
   /** Labels for X buckets (columns). Can be strings or numbers. */
   xLabels?: Array<string | number>;
   /** Labels for Y axis (rows). The order here defines row order. */
